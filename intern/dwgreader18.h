@@ -79,6 +79,7 @@ protected:
     duint64 uncompSize;
 
 private:
+    friend class DwgReader18TestAccess;
     void genMagicNumber();
 //    dwgBuffer* bufObj;
     bool parseSysPage(duint8 *decompSec, duint32 decompSize); //called: Section page map: 0x41630e3b
